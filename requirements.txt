@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pandas
+openpyxl
+requests
+beautifulsoup4
+python-docx
+python-dotenv
+aiofiles
+    
